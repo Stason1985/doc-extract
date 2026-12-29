@@ -1,0 +1,30 @@
+# Doc Extract — документы в markdown + оценка токенов
+
+Извлекает текст и структуру из PDF, DOCX, XLSX, PPTX, TXT, MD и HTML (только стандартная библиотека), отдаёт markdown и детерминированную оценку токенов, умеет сравнивать с бюджетом.
+
+## Установка
+
+```bash
+npx -y skills add Stason1985/doc-extract
+```
+
+или вручную: скопируй папку `skills/doc-extract` в `~/.claude/skills/doc-extract/` и выполни
+`python3 skills/doc-extract/scripts/doc_extract.py --demo`.
+
+## Использование
+
+Скилл — это инструкция для агента плюс готовый скрипт. Агент читает `SKILL.md`
+и вызывает скрипт, когда задача совпадает с описанием.
+
+- CLI: `python3 skills/doc-extract/scripts/doc_extract.py --help`
+- Оффлайн-демо: `python3 skills/doc-extract/scripts/doc_extract.py --demo`
+- MCP: `https://spru-skills-mcp.spru.run/mcp/doc-extract/mcp`
+- npm: `npx -y doc-extract-spru`
+
+## Требования
+
+Python 3.12, стандартная библиотека. Сеть не нужна.
+
+## Лицензия
+
+MIT © Stas Shakun / S.T.

@@ -1,0 +1,26 @@
+{
+  "name": "doc-extract",
+  "version": "0.1.0",
+  "description": "Извлекает текст и структуру из PDF, DOCX, XLSX, PPTX, TXT, MD и HTML (только стандартная библиотека), отдаёт markdown и детерминированную оценку токенов, умеет сравнивать с бюджето",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/doc-extract",
+  "license": "MIT",
+  "keywords": [
+    "doc-extract",
+    "pdf",
+    "docx",
+    "xlsx",
+    "pptx",
+    "markdown",
+    "extract",
+    "tokens",
+    "документы",
+    "извлечение"
+  ],
+  "skills": [
+    "./skills/doc-extract"
+  ]
+}
