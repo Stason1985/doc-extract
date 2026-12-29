@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stason1985/doc-extract",
-  "description": "Извлекает текст и структуру из PDF, DOCX, XLSX, PPTX, TXT, MD и HTML (только стандартная библиотека), отдаёт markdown и детерминированную оценку токенов, умеет сравнивать с бюджето",
+  "description": "Текст и структура из PDF/DOCX/XLSX/PPTX/HTML → markdown и оценка токенов.",
   "version": "0.1.0",
   "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/doc-extract/mcp",
   "title": "Doc Extract — документы в markdown + оценка токенов",
