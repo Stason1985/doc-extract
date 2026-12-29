@@ -19,7 +19,7 @@ npx -y skills add Stason1985/doc-extract
 - CLI: `python3 skills/doc-extract/scripts/doc_extract.py --help`
 - Оффлайн-демо: `python3 skills/doc-extract/scripts/doc_extract.py --demo`
 - MCP: `https://spru-skills-mcp.spru.run/mcp/doc-extract/mcp`
-- npm: `npx -y doc-extract-spru`
+- npm: `npx -y @szhmi/doc-extract-spru` (имя без области `doc-extract-spru` временно недоступно: лимит npm на новые имена)
 
 ## MCP-сервер
 
