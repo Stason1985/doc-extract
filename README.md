@@ -21,6 +21,12 @@ npx -y skills add Stason1985/doc-extract
 - MCP: `https://spru-skills-mcp.spru.run/mcp/doc-extract/mcp`
 - npm: `npx -y doc-extract-spru`
 
+## MCP-сервер
+
+- Endpoint: `POST https://spru-skills-mcp.spru.run/mcp/doc-extract/mcp` (Streamable HTTP)
+- Авторизация: ключ не требуется; лимит 60 запросов в минуту на IP
+- Инструменты: `doc_extract_run, doc_extract_demo, doc_extract_health`
+
 ## Требования
 
 Python 3.12, стандартная библиотека. Сеть не нужна.
